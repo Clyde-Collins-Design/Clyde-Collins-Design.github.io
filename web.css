@@ -273,12 +273,30 @@ flex-direction: column;
 .header {
   font-family: Haettenschweiler;
   font-size: 36px;
-  
+}
+
+.side-header {
+  font-family: bahnschrift;
+  font-size: 24px;
+  text-align: center;
+}
+
+.sub-header {
+  font-family: bahnschrift;
+  font-size: 18px;
+  text-align: left;
+  line-height: 1;
 }
 
 @media screen and (max-width: 880px) {
   .header {
     font-size: 24px;
+  }
+  .side-header {
+    font-size: 14px;
+  }
+  .sub-header {
+    font-size: 14px;
   }
 }
 
@@ -317,7 +335,7 @@ flex-direction: column;
   right: 0;
   overflow-x: hidden;
 
-  justify-content: left;
+  justify-content: center;
   text-align: center;
   align-items: center;
 
@@ -337,20 +355,24 @@ flex-direction: column;
 }
 
 .list {
-  display: grid;
   column-count: 2;
 
-  column-rule-style: solid;
+  
   column-gap: 24px;
 
   font-family: bahnschrift;
   font-size: 18px;
   line-height: 1.5;
+
+justify-content: center;
+  text-align: left;
+  align-items: center;
 }
 
 @media screen and (max-width: 880px) {
   .list {
     font-size: 14px;
+    column-count: 1;
   }
 }
 
@@ -484,8 +506,8 @@ background-color: white;
   width: 80vw;
 
 
-  font-family: Georgia, serif;
-  font-size: 18px;
+  font-family: Haettenschweiler;
+  font-size: 24px;
   font-display: block;
   line-height: 1.5;
 }
@@ -506,6 +528,7 @@ align-items: center;
 .beetle-main {
   background-color: rgb(255, 113, 97);
 }
+
 
 
 
@@ -535,6 +558,12 @@ align-items: center;
 
  .process-shot .argus-block {
   max-width: 20vw;
+  justify-content: center;
+ }
+
+ .process-shot .beetle-block {
+  max-width: 30vw;
+  
   justify-content: center;
  }
 

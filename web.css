@@ -504,6 +504,7 @@ background-color: white;
   justify-content: center;
   margin: auto;
   width: 80vw;
+  
 
 
   font-family: Haettenschweiler;
@@ -530,7 +531,9 @@ align-items: center;
 }
 
 
-
+.jimmy-main {
+  background-color: rgb(196, 255, 156);
+}
 
 @media screen and (max-width: 880px) {
 .hero-shot {

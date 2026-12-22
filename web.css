@@ -444,21 +444,23 @@ background-color: white;
   position: relative;
   justify-content: center;
   align-items: center;
-  max-height: 40vh;
+ 
   margin: 0;
   padding: 0;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
   background-color: white;
 
 }
 
 .beetle-in-use img {
- max-height: 15vh;
+ max-height: 30vh;
+ width:auto;
    justify-content: center;
-  margin: 2vh 2vw;
-  padding: 0;
-  
+  padding: 0;  
+  margin-left: 2vw;
 }
+
+
 
 
 .hero-shot {
@@ -470,6 +472,10 @@ background-color: white;
   align-items: center;
   margin: none;
   padding: none;
+
+  font-family: bahnschrift;
+  font-size: 18px;
+  line-height: 1.5;
   
 }
 
@@ -541,6 +547,11 @@ align-items: center;
   justify-content: center;
   align-items: center;
 }
+
+.beetle-in-use img{
+  max-height: 15vh;
+  width: auto;
+}
 }
 
 .process-shot {
@@ -576,6 +587,8 @@ align-items: center;
   width: 100%;
   
  }
+
+ 
 
 
  @media screen and (max-width: 880px) {
